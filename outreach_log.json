@@ -1,0 +1,105 @@
+[
+  {
+    "date": "2026-05-21",
+    "company": "Perplexity",
+    "role": "AI Engineer",
+    "message": "Impressed by Perplexity's ability to deliver real-time answers using web results. I recently developed a retrieval-augmented generation (RAG) system that enhances user queries with live data integration. It leverages advanced LLM routing and utilizes vector databases for optimal efficiency. Open to a quick call?",
+    "status": "sent"
+  },
+  {
+    "date": "2026-05-21",
+    "company": "Cursor",
+    "role": "AI Engineer",
+    "research": "Cursor builds an AI-powered code editor that integrates with Visual Studio Code, enhancing developer productivity through features like code completion, suggestions, and context-aware assistance. Their tech stack includes TypeScript, JavaScript, and various AI models for code analysis. Recently, Cursor has focused on improving its AI's contextual understanding to provide more relevant code snippets and reduce errors. An AI engineer would be attracted to work at Cursor for the opportunity to advance AI-driven coding tools, directly impacting the developer experience and collaborating with innovative technologies in a rapidly evolving field.",
+    "message": "I noticed that Cursor is enhancing its AI-powered code editor with advanced contextual understanding, which is crucial for improving developer productivity. I've built solutions leveraging RAG and vector databases for context-aware AI assistants, and I\u2019m passionate about advancing AI-driven tools that elevate the developer experience. Open to a quick call?",
+    "status": "pending"
+  },
+  {
+    "date": "2026-05-21",
+    "company": "Perplexity",
+    "role": "AI Engineer",
+    "research": "Perplexity builds an AI-driven search engine that provides answers to queries by aggregating real-time web results rather than just links. Their tech stack includes natural language processing models and web scraping technologies. A recent focus area is improving the personalization and contextual understanding of search results. An AI engineer would want to work at Perplexity to engage with cutting-edge NLP algorithms and contribute to enhancing user experience in a rapidly evolving sector of AI-driven information retrieval.",
+    "message": "I noticed that Perplexity is leveraging AI to provide real-time, aggregated answers rather than traditional links, which is an impressive approach to search. I recently developed a multi-agent pipeline using LangGraph that could enhance the contextual understanding of user queries. My hands-on experience in building AI systems, particularly in NLP, aligns with your goal of improving personalization in search results. Are you open to a quick call to discuss potential fit?",
+    "status": "pending"
+  },
+  {
+    "date": "2026-05-21",
+    "company": "Dropzone AI",
+    "role": "AI Engineer",
+    "research": "Dropzone AI specializes in automating security analyst workflows for Security Operations Center (SOC) teams using advanced AI technologies. Their tech stack likely includes machine learning frameworks, cloud computing, and data analytics tools. Recently, they have focused on enhancing automation and streamlining threat detection and response. An AI engineer would find a motivating opportunity here, as they can work at the forefront of cybersecurity innovation, contributing to impactful solutions that significantly improve security operations in an increasingly complex digital landscape.",
+    "message": "Your automation of security analyst workflows is a game changer for SOC teams. I built an AI sales agent using LangGraph and PostgreSQL, which streamlined processes and improved response times. With my experience in creating multi-agent pipelines and lead scoring systems, I could help enhance your threat detection capabilities. Open to a quick call?",
+    "status": "pending"
+  },
+  {
+    "date": "2026-05-21",
+    "company": "Dropzone AI",
+    "role": "AI Engineer",
+    "research": "Dropzone AI develops an innovative platform that automates workflows for security analysts within Security Operations Center (SOC) teams. Utilizing cutting-edge technologies, their tech stack includes AI/ML algorithms, cloud infrastructure, and data analytics tools. Recently, they have focused on enhancing threat detection capabilities and streamlining incident response processes. An AI engineer would be drawn to work at Dropzone AI for the opportunity to contribute to transformative solutions in cybersecurity, apply state-of-the-art AI technologies, and make a meaningful impact on organizational safety and security.",
+    "message": "Your platform's focus on automating workflows for SOC teams is a game-changer in cybersecurity. I recently built a multi-agent pipeline using LangGraph that could enhance incident response by aggregating and processing threat data more efficiently. My hands-on experience with AI systems makes me keen to tackle challenges like yours and drive tangible results. Open to a quick call?",
+    "status": "pending"
+  },
+  {
+    "date": "2026-05-21",
+    "company": "Vapi",
+    "role": "AI Engineer",
+    "research": "Vapi is a voice AI platform specializing in creating advanced phone agents that leverage synthetic speech and natural language processing. Their tech stack includes machine learning frameworks such as TensorFlow and PyTorch, combined with cloud services for scalability. Recently, Vapi has focused on enhancing conversational AI capabilities and integrating voice modalities to improve user interactions. An AI engineer would be drawn to Vapi for its innovative approach to transforming customer communication, the opportunity to work on cutting-edge voice technologies, and the potential for impactful contributions in a rapidly evolving field.",
+    "message": "Hi [Recipient's Name], \n\nVapi\u2019s focus on transforming customer communication through advanced voice AI is truly forward-thinking. I recently built an AI sales agent that utilizes LangGraph and RAG, which could enhance your conversational AI capabilities. I\u2019m keen to explore how my background in AI projects can contribute to your mission. Open to a quick call?  \n\nBest,  \nYurii Latushkin",
+    "status": "pending"
+  },
+  {
+    "date": "2026-05-21",
+    "company": "Global Ocean Link Poland",
+    "role": "AI intern",
+    "research": "Global Ocean Link Poland specializes in maritime logistics, facilitating efficient connections between shipping companies, ports, and cargo. They leverage cutting-edge technologies like AI for route optimization, data analytics for supply chain management, and blockchain for enhanced security. Recently, their focus has shifted towards digital transformation and sustainability initiatives to improve operational efficiency. An AI engineer would find an exciting opportunity to work on innovative solutions that directly impact global trade, contribute to environmental sustainability, and collaborate with a dynamic team in an essential industry poised for growth.",
+    "message": "Your focus on digital transformation and sustainability caught my attention. I recently built an AI sales agent that optimizes outreach processes, and I'm excited about how similar technologies can enhance maritime logistics. The chance to contribute to innovative solutions in global trade aligns with my passion for AI. Open to a quick call?",
+    "status": "pending"
+  },
+  {
+    "date": "2026-05-21",
+    "company": "Global Ocean Link Poland",
+    "role": "AI intern",
+    "research": "Global Ocean Link Poland specializes in maritime logistics, facilitating connections between shipping companies, ports, and cargo transport. They leverage a tech stack that includes cloud-based platforms, IoT for real-time tracking, and advanced analytics for optimizing shipping routes. Recently, they have focused on enhancing digital solutions to improve supply chain efficiency and sustainability. An AI engineer would find an exciting opportunity here to work on innovative AI-driven solutions, contributing to the optimization of maritime operations and addressing complex logistical challenges in a critical global industry.",
+    "message": "Global Ocean Link is tackling the complexities of maritime logistics with innovative tech solutions. I recently built an AI sales agent using LangGraph that enhances communication flow, which directly aligns with your efforts to optimize shipping routes. I'm excited about the prospect of contributing to your mission of improving supply chain efficiency. Open to a quick call?",
+    "status": "pending"
+  },
+  {
+    "date": "2026-05-21",
+    "company": "Vapi",
+    "role": "AI Engineer",
+    "research": "Vapi is a voice AI platform that specializes in creating intelligent phone agents, enabling businesses to enhance customer interactions through automated voice responses. The platform leverages advanced natural language processing (NLP), machine learning, and cloud technologies to deliver seamless communication solutions. Recently, Vapi has focused on improving its AI capabilities by integrating more sophisticated conversational features and expanding its API offerings to enhance integration capabilities with existing business systems.",
+    "message": "Vapi\u2019s focus on enhancing customer interactions through automated voice responses truly stands out in the voice AI landscape. I developed an AI sales agent using LangGraph and integrated various NLP features that improve user engagement, similar to your platform's goals. Open to a quick call?",
+    "status": "pending"
+  },
+  {
+    "date": "2026-05-21",
+    "company": "Global Ocean Link PL",
+    "role": "sails",
+    "email": "Subject: Enhancing Global Ocean Link's Digital Infrastructure\n\nGood afternoon,\n\nI noticed that Global Ocean Link PL is focusing on optimizing supply chain solutions with advanced tracking technology. The commitment to enhancing real-time shipment visibility is crucial in today\u2019s logistics market.\n\nI\u2019m Yurii Latushkin, and I have a background in marketing and operations, particularly in logistics and freight forwarding. I have helped businesses streamline their processes through AI workflows and automation systems, which drive efficiency and improve customer interaction.\n\nI believe I can support Global Ocean Link PL in further enhancing its digital infrastructure, especially in areas like CRM integration and web design. Your team's dedication to innovative solutions resonates with my experience in the logistics sector.\n\nWould love a quick call if you are open to it.  \nBest,  \nYurii Latushkin",
+    "score": 85,
+    "status": "pending"
+  },
+  {
+    "date": "2026-05-21",
+    "company": "Global Ocean Link PL",
+    "role": "sails",
+    "email": "Subject: Enhancing Your Digital Transformation Efforts  \n\nGood afternoon,  \n\nI was really impressed by how Global Ocean Link PL integrates technology to transform maritime logistics, especially your focus on optimizing logistics processes through advanced digital tools. It\u2019s exciting to see companies in this space pushing for innovation!  \n\nI\u2019m Yurii Latushkin, and I come from a background in marketing and operations, with hands-on experience in freight forwarding and startup environments. My recent work has centered around AI workflows and automation systems to streamline operations and boost business growth.  \n\nI'm reaching out because I believe my expertise could help further elevate Global Ocean Link\u2019s initiatives, particularly in enhancing your digital strategies and operations. The combination of your market position and my skill set feels like a great match.  \n\nWould love a quick call if you are open to it.  \n\nBest,  \nYurii",
+    "score": 85,
+    "status": "pending"
+  },
+  {
+    "date": "2026-05-21",
+    "company": "Damen Shipyards",
+    "role": "AI intern",
+    "email": "Subject: Your Sustainable Approach in Vessel Construction\n\nGood afternoon,\n\nI was really intrigued by Damen Shipyards' commitment to sustainability, particularly with the Damen SeaXplorer series and its hybrid propulsion systems. It\u2019s refreshing to see such dedication to minimizing ecological impact in the maritime industry.\n\nI\u2019m Yurii Latushkin, and I've recently focused on AI workflows and automation within logistics and marketing. My experience spans client acquisition, social media marketing, and startup support, all aimed at driving growth through modern digital tools.\n\nI admire Damen's innovative approach to shipbuilding and would love to explore how I could contribute to your projects as an AI intern, particularly in enhancing operational efficiencies. Would love a quick call if you are open to it.\n\nYurii Latushkin",
+    "score": 75,
+    "status": "pending"
+  },
+  {
+    "date": "2026-05-21",
+    "company": "Damen Shipyards",
+    "role": "AI intern",
+    "email": "Subject: Exploring AI Opportunities at Damen Shipyards\n\nGood afternoon,\n\nI was intrigued by Damen\u2019s modular design principles and the recent launch of the \"Damen FCS 7011\" for the offshore wind sector, showcasing your commitment to operational efficiency. \n\nI\u2019m Yurii Latushkin, with a background in marketing and logistics. Over the last three months, I\u2019ve built AI systems, including an AI sales agent and a lead-scoring Telegram bot, while developing multi-agent pipelines and retrieval systems.\n\nI am looking for an AI internship where I can contribute to cutting-edge projects in shipbuilding and technology. Damen\u2019s focus on advanced techniques and hybrid propulsion systems makes it an ideal place for me to grow and contribute. Would love a quick call if you are open to it.\n\nYurii Latushkin",
+    "score": 75,
+    "status": "pending"
+  }
+]
